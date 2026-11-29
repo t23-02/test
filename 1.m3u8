@@ -1,8 +1,6 @@
 #EXTM3U
-#EXTINF:-1,so 0
-#EXTVLCOPT:http-user-agent=Mozilla AppleWebKit Chrome Mobile Safari
-##EXTVLCOPT:http-referrer=https://moviking.ayama.fun
-http://127.0.0.1/movi.php?url=https://moviking.ayama.fun/embed?id=1256f46ef9264cb3a9e9276482257d1d&web=onflixtv.com&lang=vi
-##http://127.0.0.1/movi.php?url=https://moviking.ayama.fun/embed?id=8d6444402b76403085617bf6b58428e7
-##https://github.com/t23-02/test/raw/refs/heads/main/1a.m3u8
-##http://127.0.0.1/movi.php?url=https://moviking.ayama.fun/embed?id=8d6444402b76403085617bf6b58428e7
+#EXT-X-VERSION:3
+#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID="subs",NAME="English",DEFAULT=NO,AUTOSELECT=YES,LANGUAGE="en",URI="http://127.0.0.1/movi.php?sub=https://cdn.kaxate.shop/subtitle/ae8f4bb8728d49ca8165884a6a9a3fff?web=onflixtv.com&token2=af3cac820119482da048"
+#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID="subs",NAME="Vietnamese",DEFAULT=YES,AUTOSELECT=YES,LANGUAGE="vi",URI="http://127.0.0.1/movi.php?sub=https://cdn.kaxate.shop/subtitle/bdbac5bd03ed49149cfdef00111a9c0c?web=onflixtv.com&token2=2d1ff62de35b458585fd"
+#EXT-X-STREAM-INF:BANDWIDTH=2000000,NAME="Video"
+https://cdn.kaxate.shop/segment/1256f46ef9264cb3a9e9276482257d1d/?token1=16f7387a4c2e442db139&token3=fda6c1b1708f473dbc4f
