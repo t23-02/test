@@ -1,4 +1,8 @@
 #EXTM3U
-#EXTINF:-1,so 1
+#EXTINF:-1,so 0
 #EXTVLCOPT:http-user-agent=Mozilla AppleWebKit Chrome Mobile Safari
-https://film4k.net/api/hls/o18OkxL5LPHMczKYCjf40rXmK0R5Bokyu0U7aThxeV-78uvZTOYEJrr-CFnbrQW-OIISU019OmRn-4Z62y7AV7W6ogy4scYuhgKXu54GAXdSaydlUP_bAGto-qNAXy4NbqUN_zGlCBXoCQn6ozU/master.m3u8
+##EXTVLCOPT:http-referrer=https://moviking.ayama.fun
+http://127.0.0.1/movi.php?url=https://moviking.ayama.fun/embed?id=1256f46ef9264cb3a9e9276482257d1d&web=onflixtv.com&lang=vi
+##http://127.0.0.1/movi.php?url=https://moviking.ayama.fun/embed?id=8d6444402b76403085617bf6b58428e7
+##https://github.com/t23-02/test/raw/refs/heads/main/1a.m3u8
+##http://127.0.0.1/movi.php?url=https://moviking.ayama.fun/embed?id=8d6444402b76403085617bf6b58428e7
