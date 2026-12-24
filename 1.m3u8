@@ -1,6 +1,13 @@
 #EXTM3U
-#EXT-X-VERSION:3
-#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID="subs",NAME="English",DEFAULT=NO,AUTOSELECT=YES,LANGUAGE="en",URI="http://127.0.0.1/movi.php?sub=https://cdn.kaxate.shop/subtitle/ae8f4bb8728d49ca8165884a6a9a3fff?web=onflixtv.com&token2=af3cac820119482da048"
-#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID="subs",NAME="Vietnamese",DEFAULT=YES,AUTOSELECT=YES,LANGUAGE="vi",URI="http://127.0.0.1/movi.php?sub=https://cdn.kaxate.shop/subtitle/bdbac5bd03ed49149cfdef00111a9c0c?web=onflixtv.com&token2=2d1ff62de35b458585fd"
-#EXT-X-STREAM-INF:BANDWIDTH=2000000,NAME="Video"
-https://cdn.kaxate.shop/segment/1256f46ef9264cb3a9e9276482257d1d/?token1=16f7387a4c2e442db139&token3=fda6c1b1708f473dbc4f
+#EXT-X-VERSION:7
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="aud",NAME="Cantonese - FILM4K.PL (Stereo)",LANGUAGE="chi",CHANNELS="2",DEFAULT=YES,AUTOSELECT=YES,URI="https://film4k.pl/api/hls/A6741fzGRAnVDF_spi4sv2rpc_qa4ZHBWnATNbSPda7wZuafFG-frktf_yuGbAX8gHtIxLfKszPLW32Bw4swg45fWmXiZBd5RQSzzdRlhl_1U3YaR6y2Pg/a1.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="aud",NAME="Vietnamese (AI) - FILM4K.PL (Stereo)",LANGUAGE="vie",CHANNELS="2",DEFAULT=NO,AUTOSELECT=YES,URI="https://film4k.pl/api/hls/A6741fzGRAnVDF_spi4sv2rpc_qa4ZHBWnATNbSPda7wZuafFG-frktf_yuGbAX8gHtIxLfKszPLW32Bw4swg45fWmXiZBd5RQSzzdRlhl_1U3YaR6y2Pg/a3.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="aud-ec3",NAME="Cantonese - FILM4K.PL (6ch EAC3)",LANGUAGE="chi",CHANNELS="6",DEFAULT=YES,AUTOSELECT=YES,URI="https://film4k.pl/api/hls/A6741fzGRAnVDF_spi4sv2rpc_qa4ZHBWnATNbSPda7wZuafFG-frktf_yuGbAX8gHtIxLfKszPLW32Bw4swg45fWmXiZBd5RQSzzdRlhl_1U3YaR6y2Pg/a0.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="aud-ec3",NAME="Vietnamese (AI) - FILM4K.PL (6ch EAC3)",LANGUAGE="vie",CHANNELS="6",DEFAULT=NO,AUTOSELECT=NO,URI="https://film4k.pl/api/hls/A6741fzGRAnVDF_spi4sv2rpc_qa4ZHBWnATNbSPda7wZuafFG-frktf_yuGbAX8gHtIxLfKszPLW32Bw4swg45fWmXiZBd5RQSzzdRlhl_1U3YaR6y2Pg/a2.m3u8"
+#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID="sub",NAME="English (SDH) - FILM4K.PL",LANGUAGE="eng",DEFAULT=NO,AUTOSELECT=NO,URI="https://film4k.pl/api/hls/A6741fzGRAnVDF_spi4sv2rpc_qa4ZHBWnATNbSPda7wZuafFG-frktf_yuGbAX8gHtIxLfKszPLW32Bw4swg45fWmXiZBd5RQSzzdRlhl_1U3YaR6y2Pg/s0.m3u8"
+#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID="sub",NAME="Vietnamese - FILM4K.PL",LANGUAGE="vie",DEFAULT=NO,AUTOSELECT=NO,URI="https://film4k.pl/api/hls/A6741fzGRAnVDF_spi4sv2rpc_qa4ZHBWnATNbSPda7wZuafFG-frktf_yuGbAX8gHtIxLfKszPLW32Bw4swg45fWmXiZBd5RQSzzdRlhl_1U3YaR6y2Pg/s1.m3u8"
+#EXT-X-STREAM-INF:BANDWIDTH=6962903,RESOLUTION=1920x800,CODECS="avc1.640028,mp4a.40.2",AUDIO="aud",SUBTITLES="sub",FRAME-RATE=24.000
+https://film4k.pl/api/hls/A6741fzGRAnVDF_spi4sv2rpc_qa4ZHBWnATNbSPda7wZuafFG-frktf_yuGbAX8gHtIxLfKszPLW32Bw4swg45fWmXiZBd5RQSzzdRlhl_1U3YaR6y2Pg/v.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=6962903,RESOLUTION=1920x800,CODECS="avc1.640028,ec-3",AUDIO="aud-ec3",SUBTITLES="sub",FRAME-RATE=24.000
+https://film4k.pl/api/hls/A6741fzGRAnVDF_spi4sv2rpc_qa4ZHBWnATNbSPda7wZuafFG-frktf_yuGbAX8gHtIxLfKszPLW32Bw4swg45fWmXiZBd5RQSzzdRlhl_1U3YaR6y2Pg/v.m3u8
+# f4k 0-O7lkapwiPfS_yt1eKivixuQjmieoax9UxU0WtGWTlBWSp5AXdeE-1kePidtAWO-L1g0abXVo28qxu-kh_qgzcyEdmF6mfmDa5RW6v_UBLTJL95tH8dCAva23AFi8D06ZaY9CPjwI6o0lhvJXlRrtrrrn-NAs3Gj-LPuCoJmsDoud3Zv20Qdghjy2tOo53pydCHBIdCi9MKwIQQAjic4TrJOdWSsJrkFNLMYbE601HysBkQxzs67rvVPkUXt1A4nkAURw8tDPKA_1nTpBjWEKiLCfo
